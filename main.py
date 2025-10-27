@@ -19,7 +19,14 @@ def reset_world():
     global boy
 
     grass = Grass()
+    grass1 = Grass()
+    grass1.back()
+    grass2 = Grass()
+    grass2.front()
+
     game_world.add_object(grass, 0)
+    game_world.add_object(grass1, 0)
+    game_world.add_object(grass2, 2)
 
     boy = Boy()
     game_world.add_object(boy, 1)
