@@ -52,3 +52,5 @@ while running:
     delay(0.01)
 # finalization code
 close_canvas()
+
+#Drill-09, 2022180006 김영목 과제제출용 주석
